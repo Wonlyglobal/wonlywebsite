@@ -921,7 +921,6 @@ const Prototype = () => {
 
         <div className="absolute bottom-16 sm:bottom-6 left-6 z-40 flex gap-3">
           <Link to="/products/entrance-door/" className="rounded-full bg-[#BFA06A] px-5 py-3 text-sm text-[#221F20]">{t('Product')}</Link>
-          <Link to="/partnership/" className="rounded-full bg-black/70 px-5 py-3 text-sm text-white">{t('OEM / ODM')}</Link>
         </div>
         <button type="button" onClick={() => skipRef.current()} className="absolute bottom-6 right-6 z-40 text-[11px] tracking-[0.3em] uppercase font-light text-white/60 hover:text-white transition-colors mix-blend-difference">{ht("Skip")} ↓</button>
       </section>
