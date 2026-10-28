@@ -122,7 +122,8 @@
 
   <body>
     <!-- This React app requires JavaScript; analytics must respect preview exclusion. -->
-    <div id="root">
+    <div id="root"></div>
+    <div id="static-fallback" style="min-height:100svh;background:#f5f1ea;color:#221f20;font-family:Arial,sans-serif;display:flex;flex-direction:column">
       <!-- Keep a useful, tiny HTML shell visible while the SPA bundle is downloading.
            On slow mobile or in-app browsers the JavaScript request can stall before
            React starts; an empty root otherwise looks like a completely dead site. -->
@@ -144,6 +145,25 @@
         </section>
       </main>
     </div>
+    <script>
+      (function () {
+        var root = document.getElementById("root");
+        var fallback = document.getElementById("static-fallback");
+        function hideFallbackWhenReady() {
+          if (root && root.textContent.trim().length > 0) {
+            fallback.hidden = true;
+            return true;
+          }
+          return false;
+        }
+        if (!hideFallbackWhenReady() && root && window.MutationObserver) {
+          var observer = new MutationObserver(function () {
+            if (hideFallbackWhenReady()) observer.disconnect();
+          });
+          observer.observe(root, { childList: true, subtree: true, characterData: true });
+        }
+      })();
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
