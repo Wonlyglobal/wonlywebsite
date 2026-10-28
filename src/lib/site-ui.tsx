@@ -355,13 +355,13 @@ export function SiteHeader() {
   const openQuote = useQuoteStore((s) => s.openQuote);
   const { t } = useLocale();
   const cmsNavigation = useCmsSetting("navigation");
-  const requiredNavigation = ["product", "solutions", "oem / odm", "resources", "about wonly", "contact"];
+  const requiredNavigation = ["product", "solutions", "resources", "about wonly", "contact"];
   const cmsItems = cmsNavigation?.items ?? [];
   const normalizeNavLabel = (label: string) => label.trim().toLowerCase().replace(/products$/, "product");
   const completeCmsNavigation = requiredNavigation.every(required =>
     cmsItems.some(item => normalizeNavLabel(item.label) === required),
   );
-  const activeNav: NavItem[] = completeCmsNavigation
+  const activeNav: NavItem[] = (completeCmsNavigation
     ? cmsItems.map(item => {
         const original = NAV.find(nav => normalizeNavLabel(nav.label) === normalizeNavLabel(item.label));
         const cmsChildren = item.children?.map(child => ({
@@ -373,7 +373,7 @@ export function SiteHeader() {
           ? { ...original, label: item.label.trim() || original.label, href: item.url || original.href, children: cmsChildren?.length ? cmsChildren : original.children }
           : { label: item.label, href: item.url, children: cmsChildren };
       })
-    : NAV;
+    : NAV).filter(item => !/\boem\b|\bodm\b/i.test(item.label));
   useEffect(() => {
     const onScroll = () => setSolid(window.scrollY > 40);
     onScroll();

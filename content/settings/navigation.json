@@ -158,24 +158,6 @@
       ]
     },
     {
-      "label": "OEM / ODM",
-      "href": "/partnership",
-      "children": [
-        {
-          "label": "Security Door Manufacturing",
-          "href": "/security-door-manufacturer"
-        },
-        {
-          "label": "Smart Door Manufacturing",
-          "href": "/smart-door-manufacturer"
-        },
-        {
-          "label": "Smart Lock OEM & ODM",
-          "href": "/smart-lock-oem-odm"
-        }
-      ]
-    },
-    {
       "label": "Resources",
       "href": "/insights"
     },

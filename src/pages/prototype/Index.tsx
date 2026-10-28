@@ -29,7 +29,7 @@ const DOOR_ANIMATION_DURATION = 2800;
 const HOME_RAW = import.meta.glob("/content/settings/homepage.json", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
 const HOME_CMS = (() => { try { return JSON.parse(Object.values(HOME_RAW)[0] || "{}"); } catch { return {}; } })() as { hero?: Record<string, string>; reveal?: Record<string, string> };
 const HOME_HERO = {
-  eyebrow: HOME_CMS.hero?.eyebrow?.trim() || "Security Doors · Smart Locks · OEM/ODM Manufacturer",
+  eyebrow: HOME_CMS.hero?.eyebrow?.trim() || "Doors · Smart Doors · Smart Locks Manufacturer",
   line1: HOME_CMS.hero?.line1?.trim() || "Doors & Smart Locks",
   line2: HOME_CMS.hero?.line2?.trim() || "for Distributors",
   line3: HOME_CMS.hero?.line3?.trim() || "and Projects",
@@ -145,7 +145,6 @@ const CERT_LOGOS = [
 const PARTNERSHIP = [
   { t: "Distributor Program", d: "Join a global network backed by 30 years of brand equity, full product training and regional marketing support.", cta: "Become a Distributor", biz: "Distributor / Dealer" },
   { t: "Project Cooperation", d: "Residential, commercial, medical, hotel, government and public projects.", cta: "Submit a Project", biz: "Project / Developer" },
-  { t: "OEM / ODM Services", d: "Leverage our smart factories and 1,000+ patents to build your own branded security line.", cta: "Request OEM/ODM Brief", biz: "OEM / ODM" },
   { t: "Global Distribution Network", d: "Regional HQs, local offices and authorized partners across the Middle East, Southeast Asia and Central Asia.", cta: "Find a Local Partner", biz: "Distributor / Dealer" },
 ];
 
@@ -1064,10 +1063,10 @@ const Prototype = () => {
               <Reveal key={p.t}>
                 <button onClick={() => openQuote({ biz: p.biz, subject: p.t })} className="group w-full text-left grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 items-center py-7 md:py-9 border-b transition-colors duration-300 hover:bg-white/[0.05] px-2 md:px-6 -mx-2 md:-mx-6" style={{ borderColor: "rgba(255,255,255,0.14)" }}>
                   <div className="md:col-span-2 text-5xl md:text-7xl font-light leading-none" style={{ color: GOLD }}>{`0${i + 1}`}</div>
-                  <h3 className="md:col-span-3 text-xl md:text-2xl font-light text-white">{homePartnership(locale, i, { title: p.t, description: p.d, cta: p.cta }).title}</h3>
-                  <p className="md:col-span-4 text-sm font-normal leading-relaxed" style={{ color: "rgba(245,241,234,0.6)" }}>{homePartnership(locale, i, { title: p.t, description: p.d, cta: p.cta }).description}</p>
+                  <h3 className="md:col-span-3 text-xl md:text-2xl font-light text-white">{homePartnership(locale, i < 2 ? i : 3, { title: p.t, description: p.d, cta: p.cta }).title}</h3>
+                  <p className="md:col-span-4 text-sm font-normal leading-relaxed" style={{ color: "rgba(245,241,234,0.6)" }}>{homePartnership(locale, i < 2 ? i : 3, { title: p.t, description: p.d, cta: p.cta }).description}</p>
                   <div className="md:col-span-3 md:text-right">
-                    <span className="inline-flex items-center gap-2 text-sm font-medium text-white transition-all group-hover:gap-4">{homePartnership(locale, i, { title: p.t, description: p.d, cta: p.cta }).cta} <ArrowUpRight size={16} style={{ color: GOLD }} /></span>
+                    <span className="inline-flex items-center gap-2 text-sm font-medium text-white transition-all group-hover:gap-4">{homePartnership(locale, i < 2 ? i : 3, { title: p.t, description: p.d, cta: p.cta }).cta} <ArrowUpRight size={16} style={{ color: GOLD }} /></span>
                   </div>
                 </button>
               </Reveal>
@@ -1176,7 +1175,6 @@ const Prototype = () => {
                   {[
                     ["Distributor", "Please send distributor pricing, MOQ and market-support details."],
                     ["Project", "Please recommend specifications and pricing for my project."],
-                    ["OEM / ODM", "Please send your OEM/ODM options, MOQ and lead time."],
                   ].map(([promptType, message]) => (
                     <button key={promptType} type="button" onClick={() => applyInquiryPrompt(promptType, t(message))} className="rounded-full border border-white/20 px-3 py-2 text-xs text-white/85 transition-colors hover:border-[#BFA06A] hover:text-white">
                       {t(promptType)}
@@ -1201,7 +1199,6 @@ const Prototype = () => {
                   <option value="" disabled className="text-black">{t("Select an option…")}</option>
                   <option value="Distributor" className="text-black">{t("Distributor")}</option>
                   <option value="Project" className="text-black">{t("Project")}</option>
-                  <option value="OEM / ODM" className="text-black">{t("OEM / ODM")}</option>
                 </select>
                 {errors.interest && <span className="mt-1 block text-[11px]" style={{ color: "#e79b93" }}>{errors.interest}</span>}
               </label>
