@@ -122,7 +122,28 @@
 
   <body>
     <!-- This React app requires JavaScript; analytics must respect preview exclusion. -->
-    <div id="root"></div>
+    <div id="root">
+      <!-- Keep a useful, tiny HTML shell visible while the SPA bundle is downloading.
+           On slow mobile or in-app browsers the JavaScript request can stall before
+           React starts; an empty root otherwise looks like a completely dead site. -->
+      <main style="min-height:100svh;background:#f5f1ea;color:#221f20;font-family:Arial,sans-serif;display:flex;flex-direction:column">
+        <header style="padding:22px 24px;border-bottom:1px solid #ded8cc;display:flex;align-items:center;justify-content:space-between">
+          <a href="/" aria-label="WONLY home" style="color:#b89553;font-size:27px;font-weight:700;letter-spacing:.08em;text-decoration:none">WONLY</a>
+          <a href="mailto:inquiry@wonlyglobal.com?subject=Website%20enquiry" style="color:#221f20;text-decoration:none;font-size:14px">Contact</a>
+        </header>
+        <section style="width:calc(100% - 48px);max-width:760px;margin:auto;padding:64px 0;text-align:center">
+          <p style="color:#9b7a3e;letter-spacing:.2em;font-size:12px">SECURITY DOORS · SMART LOCKS</p>
+          <h1 style="font-size:clamp(32px,8vw,64px);font-weight:500;line-height:1.12;margin:20px 0">Open the door<br>to your next market</h1>
+          <p style="font-size:17px;line-height:1.7;color:#655f56">A trusted manufacturer of premium security doors and smart locks, supplying distributors and projects worldwide.</p>
+          <nav aria-label="Main links" style="display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px">
+            <a href="/products/security-doors/" style="padding:13px 20px;border-radius:999px;background:#c8a96b;color:#221f20;text-decoration:none">Security Doors</a>
+            <a href="/products/smart-locks/" style="padding:13px 20px;border-radius:999px;background:#221f20;color:#fff;text-decoration:none">Smart Locks</a>
+            <a href="/partnership/" style="padding:13px 20px;border:1px solid #b8afa0;border-radius:999px;color:#221f20;text-decoration:none">Partnership</a>
+          </nav>
+          <p style="margin-top:32px;color:#756f65;font-size:14px">If the full page does not appear, <a href="/" style="color:#80622c">tap here to reload</a> or email <a href="mailto:inquiry@wonlyglobal.com" style="color:#80622c">inquiry@wonlyglobal.com</a>.</p>
+        </section>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
