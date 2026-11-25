@@ -72,6 +72,9 @@ export function localizeEntranceDoor(data: ProductPageData, locale: Locale): Pro
 }
 
 const SECURITY_TEXT: Partial<Record<Locale, Record<string, string>>> = {
+  en: {
+    "Hero Description": "WONLY offers security door options for residential, commercial and institutional projects, from smart flagship models to fire-rated ranges. Review product specifications and contact our team to discuss project requirements.",
+  },
   ar: {
     "SEO Title": "مصنّع أبواب أمان وأبواب مقاومة للحريق | WONLY", "SEO Description": "WONLY مصنّع ومورّد OEM/ODM لأبواب الأمان: أبواب روبوتية وأبواب EN 1634 مقاومة للحريق 90 دقيقة وأبواب طبية وفاخرة للموزعين والمشاريع.",
     "Security Doors · Since 1996": "أبواب أمان · منذ 1996", "Engineered to": "مصممة من أجل", "defend": "حماية", "every entry": "كل مدخل", "Hero Description": "من الأبواب الروبوتية الرائدة إلى سلاسل المشاريع المقاومة للحريق، حماية معتمدة وجاهزة للمشاريع السكنية والتجارية والمؤسسية حول العالم.", "View the Range": "عرض المجموعة",
