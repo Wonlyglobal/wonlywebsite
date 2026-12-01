@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
   "site": "wonlyglobal.com",
-  "generated_at": "2026-11-30T10:31:26.985Z",
+  "generated_at": "2026-12-01T18:02:45.204Z",
   "freshness": {
     "ga4": {
-      "through": "2026-11-29",
+      "through": "2026-11-30",
       "lag_days": 1,
       "status": "ok"
     },
     "gsc": {
-      "through": "2026-11-27",
+      "through": "2026-11-28",
       "lag_days": 3,
       "status": "ok"
     },
@@ -22,9 +22,9 @@
     "7d": {
       "gsc": {
         "clicks": 14,
-        "impressions": 953,
-        "ctr": 0.014690451206715634,
-        "avg_position": 15.59601259181532
+        "impressions": 1001,
+        "ctr": 0.013986013986013986,
+        "avg_position": 15.572427572427573
       },
       "ga4": {
         "organic_sessions": 43
@@ -32,13 +32,13 @@
     },
     "28d": {
       "gsc": {
-        "clicks": 63,
-        "impressions": 3354,
-        "ctr": 0.018783542039355994,
-        "avg_position": 13.713178294573643
+        "clicks": 64,
+        "impressions": 3409,
+        "ctr": 0.018773833968905838,
+        "avg_position": 13.772953945438545
       },
       "ga4": {
-        "organic_sessions": 137
+        "organic_sessions": 133
       }
     }
   },
@@ -46,13 +46,13 @@
     {
       "country": "ES",
       "gsc_7d": {
-        "clicks": 3,
-        "impressions": 72,
-        "ctr": 0.041666666666666664,
-        "avg_position": 7.416666666666667
+        "clicks": 5,
+        "impressions": 83,
+        "ctr": 0.060240963855421686,
+        "avg_position": 7.421686746987952
       },
       "ga4_7d": {
-        "organic_sessions": 9
+        "organic_sessions": 10
       },
       "status": "ok"
     },
@@ -62,7 +62,7 @@
         "clicks": 1,
         "impressions": 14,
         "ctr": 0.07142857142857142,
-        "avg_position": 7.785714285714286
+        "avg_position": 8.142857142857142
       },
       "ga4_7d": {
         "organic_sessions": 1
@@ -72,8 +72,8 @@
   ],
   "funnel": {
     "organic_7d": {
-      "cta_click": 10,
-      "form_open": 11,
+      "cta_click": 11,
+      "form_open": 12,
       "form_start": 4,
       "inquiry_prompt_select": 6,
       "form_submit": 1,
@@ -83,8 +83,8 @@
       "contact_click": 1
     },
     "organic_28d": {
-      "cta_click": 20,
-      "form_open": 28,
+      "cta_click": 19,
+      "form_open": 24,
       "form_start": 7,
       "inquiry_prompt_select": 7,
       "form_submit": 2,
@@ -94,8 +94,8 @@
       "contact_click": 2
     },
     "all_channels_7d": {
-      "cta_click": 41,
-      "form_open": 50,
+      "cta_click": 47,
+      "form_open": 57,
       "form_start": 4,
       "inquiry_prompt_select": 6,
       "form_submit": 1,
@@ -105,8 +105,8 @@
       "contact_click": 4
     },
     "all_channels_28d": {
-      "cta_click": 72,
-      "form_open": 102,
+      "cta_click": 79,
+      "form_open": 106,
       "form_start": 11,
       "inquiry_prompt_select": 7,
       "form_submit": 4,
@@ -141,13 +141,13 @@
         "clicks": 0,
         "impressions": 9,
         "ctr": 0,
-        "avg_position": 8.222222222222221
+        "avg_position": 7.555555555555555
       },
       "gsc_28d": {
         "clicks": 1,
-        "impressions": 60,
-        "ctr": 0.016666666666666666,
-        "avg_position": 7.9
+        "impressions": 57,
+        "ctr": 0.017543859649122806,
+        "avg_position": 7.912280701754386
       },
       "issues": []
     },
@@ -162,9 +162,9 @@
       },
       "gsc_28d": {
         "clicks": 0,
-        "impressions": 32,
+        "impressions": 29,
         "ctr": 0,
-        "avg_position": 44.9375
+        "avg_position": 49.48275862068966
       },
       "issues": []
     },
@@ -252,7 +252,7 @@
         "clicks": 0,
         "impressions": 9,
         "ctr": 0,
-        "avg_position": 8.222222222222221
+        "avg_position": 7.555555555555555
       },
       "decision": null
     }
@@ -274,26 +274,26 @@
   "sources": [
     {
       "name": "GA4",
-      "captured_at": "2026-11-30T10:31:26.985Z",
-      "through": "2026-11-29",
+      "captured_at": "2026-12-01T18:02:45.204Z",
+      "through": "2026-11-30",
       "status": "ok"
     },
     {
       "name": "GSC",
-      "captured_at": "2026-11-30T10:31:26.985Z",
-      "through": "2026-11-27",
+      "captured_at": "2026-12-01T18:02:45.204Z",
+      "through": "2026-11-28",
       "status": "ok"
     },
     {
       "name": "SEMrush",
-      "captured_at": "2026-11-30T10:31:26.985Z",
+      "captured_at": "2026-12-01T18:02:45.204Z",
       "through": "2026-09-07",
       "status": "stale"
     },
     {
       "name": "production_audit",
-      "captured_at": "2026-11-30T10:31:26.985Z",
-      "through": "2026-11-30",
+      "captured_at": "2026-12-01T18:02:45.204Z",
+      "through": "2026-12-01",
       "status": "ok"
     }
   ]
