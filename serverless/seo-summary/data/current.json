@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
   "site": "wonlyglobal.com",
-  "generated_at": "2026-12-01T18:02:45.204Z",
+  "generated_at": "2026-12-02T23:20:19.500Z",
   "freshness": {
     "ga4": {
-      "through": "2026-11-30",
+      "through": "2026-12-01",
       "lag_days": 1,
       "status": "ok"
     },
     "gsc": {
-      "through": "2026-11-28",
+      "through": "2026-11-29",
       "lag_days": 3,
       "status": "ok"
     },
@@ -22,23 +22,23 @@
     "7d": {
       "gsc": {
         "clicks": 14,
-        "impressions": 1001,
-        "ctr": 0.013986013986013986,
-        "avg_position": 15.572427572427573
+        "impressions": 1024,
+        "ctr": 0.013671875,
+        "avg_position": 15.59375
       },
       "ga4": {
-        "organic_sessions": 43
+        "organic_sessions": 49
       }
     },
     "28d": {
       "gsc": {
-        "clicks": 64,
-        "impressions": 3409,
-        "ctr": 0.018773833968905838,
-        "avg_position": 13.772953945438545
+        "clicks": 61,
+        "impressions": 3439,
+        "ctr": 0.017737714451875546,
+        "avg_position": 13.764466414655423
       },
       "ga4": {
-        "organic_sessions": 133
+        "organic_sessions": 135
       }
     }
   },
@@ -47,9 +47,9 @@
       "country": "ES",
       "gsc_7d": {
         "clicks": 5,
-        "impressions": 83,
-        "ctr": 0.060240963855421686,
-        "avg_position": 7.421686746987952
+        "impressions": 85,
+        "ctr": 0.058823529411764705,
+        "avg_position": 7.552941176470588
       },
       "ga4_7d": {
         "organic_sessions": 10
@@ -72,8 +72,8 @@
   ],
   "funnel": {
     "organic_7d": {
-      "cta_click": 11,
-      "form_open": 12,
+      "cta_click": 14,
+      "form_open": 16,
       "form_start": 4,
       "inquiry_prompt_select": 6,
       "form_submit": 1,
@@ -83,8 +83,8 @@
       "contact_click": 1
     },
     "organic_28d": {
-      "cta_click": 19,
-      "form_open": 24,
+      "cta_click": 22,
+      "form_open": 27,
       "form_start": 7,
       "inquiry_prompt_select": 7,
       "form_submit": 2,
@@ -94,26 +94,26 @@
       "contact_click": 2
     },
     "all_channels_7d": {
-      "cta_click": 47,
-      "form_open": 57,
-      "form_start": 4,
-      "inquiry_prompt_select": 6,
-      "form_submit": 1,
-      "generate_lead": 1,
+      "cta_click": 55,
+      "form_open": 65,
+      "form_start": 6,
+      "inquiry_prompt_select": 11,
+      "form_submit": 2,
+      "generate_lead": 2,
       "form_error": 0,
       "form_abandon": 2,
       "contact_click": 4
     },
     "all_channels_28d": {
-      "cta_click": 79,
-      "form_open": 106,
+      "cta_click": 83,
+      "form_open": 107,
       "form_start": 11,
-      "inquiry_prompt_select": 7,
+      "inquiry_prompt_select": 12,
       "form_submit": 4,
       "generate_lead": 4,
       "form_error": 0,
       "form_abandon": 2,
-      "contact_click": 9
+      "contact_click": 5
     }
   },
   "pages": [
@@ -128,9 +128,9 @@
       },
       "gsc_28d": {
         "clicks": 0,
-        "impressions": 30,
+        "impressions": 29,
         "ctr": 0,
-        "avg_position": 8.333333333333332
+        "avg_position": 8.275862068965516
       },
       "issues": []
     },
@@ -274,26 +274,26 @@
   "sources": [
     {
       "name": "GA4",
-      "captured_at": "2026-12-01T18:02:45.204Z",
-      "through": "2026-11-30",
+      "captured_at": "2026-12-02T23:20:19.500Z",
+      "through": "2026-12-01",
       "status": "ok"
     },
     {
       "name": "GSC",
-      "captured_at": "2026-12-01T18:02:45.204Z",
-      "through": "2026-11-28",
+      "captured_at": "2026-12-02T23:20:19.500Z",
+      "through": "2026-11-29",
       "status": "ok"
     },
     {
       "name": "SEMrush",
-      "captured_at": "2026-12-01T18:02:45.204Z",
+      "captured_at": "2026-12-02T23:20:19.500Z",
       "through": "2026-09-07",
       "status": "stale"
     },
     {
       "name": "production_audit",
-      "captured_at": "2026-12-01T18:02:45.204Z",
-      "through": "2026-12-01",
+      "captured_at": "2026-12-02T23:20:19.500Z",
+      "through": "2026-12-02",
       "status": "ok"
     }
   ]
