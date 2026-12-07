@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
   "site": "wonlyglobal.com",
-  "generated_at": "2026-12-06T09:25:55.999Z",
+  "generated_at": "2026-12-07T10:29:04.217Z",
   "freshness": {
     "ga4": {
-      "through": "2026-12-05",
+      "through": "2026-12-06",
       "lag_days": 1,
       "status": "ok"
     },
     "gsc": {
-      "through": "2026-12-03",
+      "through": "2026-12-04",
       "lag_days": 3,
       "status": "ok"
     },
@@ -21,21 +21,21 @@
   "windows": {
     "7d": {
       "gsc": {
-        "clicks": 22,
-        "impressions": 1030,
-        "ctr": 0.021359223300970873,
-        "avg_position": 12.401941747572815
+        "clicks": 25,
+        "impressions": 1058,
+        "ctr": 0.023629489603024575,
+        "avg_position": 13.690926275992439
       },
       "ga4": {
-        "organic_sessions": 42
+        "organic_sessions": 40
       }
     },
     "28d": {
       "gsc": {
-        "clicks": 71,
-        "impressions": 3613,
-        "ctr": 0.019651259341267643,
-        "avg_position": 13.70606144478273
+        "clicks": 73,
+        "impressions": 3672,
+        "ctr": 0.019880174291938998,
+        "avg_position": 14.029411764705882
       },
       "ga4": {
         "organic_sessions": 149
@@ -46,13 +46,13 @@
     {
       "country": "ES",
       "gsc_7d": {
-        "clicks": 6,
-        "impressions": 82,
-        "ctr": 0.07317073170731707,
-        "avg_position": 7.817073170731708
+        "clicks": 5,
+        "impressions": 87,
+        "ctr": 0.05747126436781609,
+        "avg_position": 9.03448275862069
       },
       "ga4_7d": {
-        "organic_sessions": 5
+        "organic_sessions": 4
       },
       "status": "ok"
     },
@@ -60,9 +60,9 @@
       "country": "MX",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 26,
+        "impressions": 27,
         "ctr": 0,
-        "avg_position": 12
+        "avg_position": 12.037037037037036
       },
       "ga4_7d": {
         "organic_sessions": 0
@@ -124,13 +124,13 @@
         "clicks": 0,
         "impressions": 9,
         "ctr": 0,
-        "avg_position": 7.777777777777778
+        "avg_position": 7.888888888888889
       },
       "gsc_28d": {
         "clicks": 0,
-        "impressions": 30,
+        "impressions": 29,
         "ctr": 0,
-        "avg_position": 7.933333333333334
+        "avg_position": 8.03448275862069
       },
       "issues": []
     },
@@ -139,15 +139,15 @@
       "role": "article",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 29,
+        "impressions": 33,
         "ctr": 0,
-        "avg_position": 6.482758620689655
+        "avg_position": 6.545454545454546
       },
       "gsc_28d": {
         "clicks": 1,
-        "impressions": 66,
-        "ctr": 0.015151515151515152,
-        "avg_position": 7.787878787878788
+        "impressions": 71,
+        "ctr": 0.014084507042253521,
+        "avg_position": 7.746478873239437
       },
       "issues": []
     },
@@ -226,7 +226,7 @@
         "clicks": 0,
         "impressions": 9,
         "ctr": 0,
-        "avg_position": 7.777777777777778
+        "avg_position": 7.888888888888889
       },
       "decision": null
     },
@@ -250,9 +250,9 @@
       "latest": {
         "window": "7d",
         "clicks": 0,
-        "impressions": 29,
+        "impressions": 33,
         "ctr": 0,
-        "avg_position": 6.482758620689655
+        "avg_position": 6.545454545454546
       },
       "decision": null
     }
@@ -274,26 +274,26 @@
   "sources": [
     {
       "name": "GA4",
-      "captured_at": "2026-12-06T09:25:55.999Z",
-      "through": "2026-12-05",
+      "captured_at": "2026-12-07T10:29:04.217Z",
+      "through": "2026-12-06",
       "status": "ok"
     },
     {
       "name": "GSC",
-      "captured_at": "2026-12-06T09:25:55.999Z",
-      "through": "2026-12-03",
+      "captured_at": "2026-12-07T10:29:04.217Z",
+      "through": "2026-12-04",
       "status": "ok"
     },
     {
       "name": "SEMrush",
-      "captured_at": "2026-12-06T09:25:55.999Z",
+      "captured_at": "2026-12-07T10:29:04.217Z",
       "through": "2026-09-07",
       "status": "stale"
     },
     {
       "name": "production_audit",
-      "captured_at": "2026-12-06T09:25:55.999Z",
-      "through": "2026-12-06",
+      "captured_at": "2026-12-07T10:29:04.217Z",
+      "through": "2026-12-07",
       "status": "ok"
     }
   ]
