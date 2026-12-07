@@ -23,8 +23,17 @@
     "Avoid unsupported continent-wide demand statistics and country-specific legal or certification claims. Verify any such claim against current primary sources during drafting.",
     "Every article must have a distinct buyer problem and at least three contextual internal links plus a relevant inquiry path.",
     "As of 2026-10-29, slots 3-20 have six-language draft files and unique cover assets locally; they remain unpublished until individual QA/build and scheduled dates. Draft creation is not publication.",
-    "As of 2026-11-16, the 2026-10-29 through 2026-11-07 publication window is closed. Only slots 1-2 have public verification records; all later slots remain unpublished/missed (slots 9-10 also retain the recorded TypeScript-gate failure). Do not backfill or expose these expired articles."
+    "As of 2026-11-16, the 2026-10-29 through 2026-11-07 publication window is closed. Only slots 1-2 have records verifying publication within the original window; later slots have no such historical verification (slots 9-10 also retain the recorded TypeScript-gate failure). Do not backfill or expose these expired articles.",
+    "A later public-site audit is recorded separately from original-window publication evidence. Current accessibility does not retroactively establish on-time publication."
   ],
+  "current_public_audit": {
+    "audited_at": "2026-12-02",
+    "pages_verified": 20,
+    "localized_urls_expected": 120,
+    "localized_urls_http_200": 120,
+    "scope": "Read-only public-site URL and static SEO checks for the 20 queued article routes in six languages.",
+    "limitation": "This audit confirms current accessibility and checked static SEO fields only; it does not establish when each URL first went live or prove publication within the 2026-10-29 to 2026-11-07 window."
+  },
   "articles": [
     {
       "slot": 1,

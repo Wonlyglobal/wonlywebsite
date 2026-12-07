@@ -128,10 +128,16 @@ const africaDueToday = africaArticles.filter((a) => a.date === today);
 const africaFuture = africaArticles.filter((a) => a.date > today).sort((a, b) => a.date.localeCompare(b.date));
 const africaVerifiedLive = africaArticles.filter((a) => /^live_verified_public_page_/.test(a.production_status || ""));
 const africaMissed = africaArticles.filter((a) => a.date < today && !/^live_verified_public_page_/.test(a.production_status || ""));
+const africaPublicAudit = africaBatch?.current_public_audit;
+const africaPublicAuditDate = africaPublicAudit?.audited_at || "";
+const africaPublicAuditAgeDays = africaPublicAuditDate
+  ? Math.floor((Date.parse(`${today}T00:00:00Z`) - Date.parse(`${africaPublicAuditDate}T00:00:00Z`)) / 86400000)
+  : Infinity;
+const africaPublicAuditFresh = africaPublicAuditAgeDays >= 0 && africaPublicAuditAgeDays <= 7;
 const africaStatusLabel = (article) => {
   const status = article.production_status || "";
   if (/^live_verified_public_page_/.test(status)) return "已核验上线";
-  if (/^missed_/.test(status)) return `逾期未发布（${status.replace(/^missed_/, "").replaceAll("_", " ")}）`;
+  if (/^missed_/.test(status)) return `错过原发布窗口（不补发；${status.replace(/^missed_/, "").replaceAll("_", " ")}）`;
   if (/^deferred_/.test(status)) return `已延期（${status.replace(/^deferred_/, "").replaceAll("_", " ")}）`;
   if (/build_static_seo_and_publication_audit_passed_pending_production_deploy/.test(status)) return "发布门槛已通过，待生产部署与公网核验";
   if (existsSync(`content/articles/${article.slug}.md`)) return "稿件已进入当前版本，等待发布验收";
@@ -172,8 +178,12 @@ if (dueBySlug.size) {
   md.push("• 今日无文章排期");
 }
 if (africaBatch) {
-  md.push(`**🌍 非洲市场批次**：正式站核验 ${africaVerifiedLive.length}/${africaArticles.length} 篇；今日排期 ${africaDueToday.length} 篇`);
-  if (africaMissed.length) md.push(`**⏱️ 逾期未上线**：${africaMissed.length} 篇；原排期已过，按“不补发”规则保留为未发布`);
+  if (africaPublicAuditFresh) {
+    md.push(`**🌍 非洲市场批次**：正式站最近核验 ${africaPublicAudit.pages_verified}/${africaArticles.length} 篇可访问；六语言 URL ${africaPublicAudit.localized_urls_http_200}/${africaPublicAudit.localized_urls_expected} 个 HTTP 200（核验日期 ${africaPublicAuditDate}；表示当前可访问，不代表原排期窗口内上线）`);
+  } else {
+    md.push(`**🌍 非洲市场批次**：当前正式站状态未获取；历史原发布窗口内上线核验 ${africaVerifiedLive.length}/${africaArticles.length} 篇；今日排期 ${africaDueToday.length} 篇`);
+  }
+  if (africaMissed.length) md.push(`**⏱️ 原窗口发布记录**：${africaMissed.length} 篇未取得窗口内上线验证；窗口已关闭，按“不补发”规则不追补（这不表示这些页面当前不可访问）`);
   md.push(`**📆 批次后续排期**：${africaFuture.length} 篇${africaFuture[0] ? `；下一篇 ${africaFuture[0].date}` : "；没有后续排期"}`);
 }
 md.push(`**📚 内容库**：当前版本 ${arts.length} 篇稿件（计划日期已到 ${live.length} 篇、未来日期 ${scheduled.length} 篇；日期到期不等于实际上线）${next ? `；下一篇 ${next.date}` : ""}`);
