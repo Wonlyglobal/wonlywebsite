@@ -1,0 +1,166 @@
+# --- Dependencies ---
+node_modules/
+jspm_packages/
+
+# --- Package manager caches / debug logs ---
+.npm/
+.pnpm-store/
+.pnpm-debug.log*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+bun-debug.log*
+
+# --- Logs & diagnostics ---
+logs/
+*.log
+report.[0-9]*.json
+
+# --- Runtime data / pids ---
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# --- Env files (keep examples) ---
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.local.example
+
+# --- Coverage ---
+coverage/
+.nyc_output/
+
+# --- Build outputs / caches ---
+dist/
+build/
+electron-dist/
+dist-electron/
+out/
+bin/
+.tmp/
+tmp/
+temp/
+.cache/
+.esbuild/
+.esbuild-cache/
+.parcel-cache/
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+.vite/
+.vite-inspect/
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Common web frameworks ---
+.next/
+.nuxt/
+.svelte-kit/
+.storybook-out/
+storybook-static/
+.angular/
+.docusaurus/
+.vercel/
+.netlify/
+.output/
+
+# --- E2E / testing artifacts ---
+playwright-report/
+test-results/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# --- Editors & OS junk ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+.idea/
+*.iml
+.vs/
+*.swp
+.DS_Store
+Thumbs.db
+.node_repl_history
+
+# --- Uploaded Files ---
+uploaded_files/
+
+# --- Claude Code / local agent artifacts ---
+.claude/settings.local.json
+.playwright-mcp/
+# root-level debug screenshots from preview/verification
+/*.png
+# Internal briefs & raw source assets — kept local (repo is public); optimized WebP copies live in public/images
+docs/
+!docs/
+docs/*
+!docs/worklog.md
+!docs/daily-report-standard.md
+public/项目案例/
+public/images/factory door.png
+# Raw source assets with burned-in Chinese text / internal docs — must NOT ship on the English B2B site
+public/images/王力与著名企业单位合作图片20221022/
+public/images/*.pdf
+public/images/图片生成-*.png
+public/*.pdf
+# Heavy raw source media — the site serves optimized .webp copies; keep only the used hero clip.
+# These bloat the GitHub Pages deploy (~190MB) without being rendered anywhere.
+public/videos/*.mov
+public/videos/factory-tour.mp4
+public/images/IMG_*.JPG
+public/images/factory-inspect.jpg
+public/images/factory-pano.jpg
+public/images/factory-robot.jpg
+public/images/product-1.png
+public/images/hero-door.png
+public/images/wood-1.png
+public/images/haja-3.jpg
+public/images/proj-s-*.png
+public/images/proj-s-1.jpg
+public/images/proj-s-3.jpg
+public/images/proj-s-4.jpg
+public/images/proj-s-6.jpg
+public/images/proj-s-8.jpg
+public/images/proj-s-9.jpg
+public/images/alu-k300pro.png
+public/images/alu-t200.png
+# Stray raw product-photo folder (singular "image/") — not referenced by the live site
+public/image/
+# Burned-in Chinese developer-logo grid — violates the no-Chinese-text rule; replaced by industry photos
+public/images/partners-re.webp
+# Unused 302KB duplicate of landmark-metro.webp
+public/images/landmark-govhousing.webp
+# Burned-in Chinese text ("天津金逸村") — violates the no-Chinese-text rule
+public/images/proj-s-5.webp
+# Baidu (百科) watermark — not clean for an English B2B site
+public/images/proj-2.webp
+# Unused raw door PNGs (only door-k300pro.png is referenced)
+public/images/door-k300max.png
+public/images/door-t200.png
+# Raw project-photo sources — the site serves optimized .webp copies
+public/images/project/
+public/images/项目案例/
+# Unused factory shot with burned-in Chinese "模芯立体库-1" (HQ card uses card-listed-group4.jpg)
+public/images/card-listed-group.jpg
+# Product gallery: keep only the optimized prod-*.jpg / nav-*.jpg; ignore raw sources + mockups
+public/images/5products/*
+!public/images/5products/prod-*.jpg
+!public/images/5products/nav-*.jpg
+!public/images/5products/nav-*.png
+!public/images/5products/dropdown-*.png
+# Nav dropdown thumbnails: keep the small *.jpg product shots; ignore heavy raw PNG sources
+public/images/header/*.png

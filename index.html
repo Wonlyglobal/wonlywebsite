@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){if(/^\/(?:cms|admin)(?:\/|$)/i.test(w.location.pathname)||/(?:[?&])cms_(?:canvas|stage)=/i.test(w.location.search))return;w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-524GQLMJ');</script>
+    <!-- End Google Tag Manager -->
+
+    <!-- spa-github-pages: decode a path bounced here by 404.html back into the URL
+         so BrowserRouter can render deep links on GitHub Pages. Must run before the app. -->
+    <script type="text/javascript">
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search.slice(1).split('&').map(function (s) {
+            return s.replace(/~and~/g, '&');
+          }).join('?');
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      }(window.location));
+    </script>
+
+    <script>
+      (() => {
+        const base = new URL("%BASE_URL%", location.origin);
+        const path = location.pathname.slice(base.pathname.length).replace(/\/$/, "");
+        if (!location.pathname.startsWith(base.pathname) ||
+            !/^(?:ar|es|fr|pt|ru)?$/.test(path) ||
+            new URLSearchParams(location.search).get("cms_canvas") === "1") return;
+
+        const cover = document.createElement("link");
+        cover.rel = "preload";
+        cover.as = "image";
+        const size = matchMedia("(max-width: 767px)").matches ? "mobile" : "desktop";
+        cover.href = new URL(`videos/home-factory-banner-hd-${size}.webp`, base).href;
+        cover.fetchPriority = "high";
+        document.head.append(cover);
+        document.documentElement.style.setProperty("--home-banner-cover", `url("${cover.href}")`);
+        document.documentElement.setAttribute("data-home-banner-cover", "");
+
+        if (size === "mobile" &&
+            !matchMedia("(prefers-reduced-motion: reduce)").matches &&
+            !navigator.connection?.saveData) {
+          document.documentElement.dataset.homeBannerEarlySource =
+            new URL("videos/home-factory-banner-hd-mobile.mp4", base).href;
+        }
+      })();
+    </script>
+
+    <style>
+      #home-banner-early-video {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        pointer-events: none;
+      }
+      #home-banner-loading {
+        min-height: 100vh;
+        background: #0d0d0d;
+      }
+      [data-home-banner-cover] #home-banner-loading,
+      [data-home-banner-cover] #static-fallback > main {
+        min-height: 94svh !important;
+        background: linear-gradient(#14161a80, #14161a80), var(--home-banner-cover) center / cover no-repeat #4b4a46 !important;
+        color: white;
+      }
+      [data-home-banner-cover] #static-fallback > main header a:last-child,
+      [data-home-banner-cover] #static-fallback > main section > p,
+      [data-home-banner-cover] #static-fallback > main section > p a,
+      [data-home-banner-cover] #static-fallback > main nav a:last-child {
+        color: white !important;
+      }
+      @media (max-width: 767px) {
+        [data-home-banner-cover] #home-banner-loading,
+        [data-home-banner-cover] #static-fallback > main {
+          min-height: 88svh !important;
+        }
+      }
+    </style>
+
+    <title>Door &amp; Smart Lock Manufacturer | WONLY Global</title>
+    <meta name="description" content="Explore WONLY’s steel doors, wooden doors, smart doors and smart locks, with OEM/ODM manufacturing for distributors and project buyers worldwide." />
+    <meta name="author" content="WONLY" />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#221F20" />
+
+    <!-- Preload self-hosted fonts (used on every page) -->
+    <link rel="preload" href="/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/poppins-300.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Brand favicon: standalone gold W mark. Bump the version when the icon changes. -->
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=gold-w-clean-20261016" />
+    <link rel="icon" type="image/png" sizes="256x256" href="/favicon-256.png?v=gold-w-clean-20261016" />
+    <link rel="shortcut icon" href="/favicon.ico?v=gold-w-clean-20261016" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=gold-w-clean-20261016" />
+
+    <link rel="canonical" href="https://www.wonlyglobal.com/" />
+    <link rel="alternate" hreflang="en" href="https://www.wonlyglobal.com/" />
+    <link rel="alternate" hreflang="ar" href="https://www.wonlyglobal.com/ar/" />
+    <link rel="alternate" hreflang="fr" href="https://www.wonlyglobal.com/fr/" />
+    <link rel="alternate" hreflang="ru" href="https://www.wonlyglobal.com/ru/" />
+    <link rel="alternate" hreflang="es" href="https://www.wonlyglobal.com/es/" />
+    <link rel="alternate" hreflang="pt" href="https://www.wonlyglobal.com/pt/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.wonlyglobal.com/" />
+
+    <meta property="og:title" content="Door &amp; Smart Lock Manufacturer | WONLY Global" />
+    <meta property="og:description" content="Explore WONLY’s steel doors, wooden doors, smart doors and smart locks, with OEM/ODM manufacturing for distributors and project buyers worldwide." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="WONLY" />
+    <meta property="og:url" content="https://www.wonlyglobal.com/" />
+    <meta property="og:image" content="https://www.wonlyglobal.com/og-wonly-factory.jpg" />
+    <meta property="og:image:secure_url" content="https://www.wonlyglobal.com/og-wonly-factory.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="WONLY smart security manufacturing factory" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Door &amp; Smart Lock Manufacturer | WONLY Global" />
+    <meta name="twitter:description" content="Explore WONLY’s steel doors, wooden doors, smart doors and smart locks, with OEM/ODM manufacturing for distributors and project buyers worldwide." />
+    <meta name="twitter:image" content="https://www.wonlyglobal.com/og-wonly-factory.jpg" />
+    <meta name="twitter:image:alt" content="WONLY smart security manufacturing factory" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "WONLY",
+        "legalName": "WONLY Security Technology Holding Co., Ltd.",
+        "url": "https://www.wonlyglobal.com/",
+        "logo": "https://www.wonlyglobal.com/images/logo-trim.png",
+        "image": "https://www.wonlyglobal.com/og-wonly-factory.jpg",
+        "description": "China's leading security door and smart lock brand — 30 years of manufacturing excellence, serving 200M+ users worldwide.",
+        "email": "inquiry@wonlyglobal.com",
+        "sameAs": ["https://www.linkedin.com/company/wonly"]
+      }
+    </script>
+  </head>
+
+  <body>
+    <script>
+      (() => {
+        const source = document.documentElement.dataset.homeBannerEarlySource;
+        if (!source || window.wonlyStartHomeApp) return;
+
+        const video = document.createElement("video");
+        video.id = "home-banner-early-video";
+        video.muted = true;
+        video.defaultMuted = true;
+        video.playsInline = true;
+        video.preload = "auto";
+        video.setAttribute("aria-hidden", "true");
+        document.body.append(video);
+        video.src = source;
+        void video.play().catch(() => {});
+      })();
+    </script>
+    <!-- This React app requires JavaScript; analytics must respect preview exclusion. -->
+    <div id="root"></div>
+    <div id="static-fallback" style="min-height:100svh;background:#f5f1ea;color:#221f20;font-family:Arial,sans-serif;display:flex;flex-direction:column">
+      <!-- Keep a useful, tiny HTML shell visible while the SPA bundle is downloading.
+           On slow mobile or in-app browsers the JavaScript request can stall before
+           React starts; an empty root otherwise looks like a completely dead site. -->
+      <main style="min-height:100svh;background:#f5f1ea;color:#221f20;font-family:Arial,sans-serif;display:flex;flex-direction:column">
+        <header style="padding:22px 24px;border-bottom:1px solid #ded8cc;display:flex;align-items:center;justify-content:space-between">
+          <a href="/" aria-label="WONLY home" style="color:#b89553;font-size:27px;font-weight:700;letter-spacing:.08em;text-decoration:none">WONLY</a>
+          <a href="mailto:inquiry@wonlyglobal.com?subject=Website%20enquiry" style="color:#221f20;text-decoration:none;font-size:14px">Contact</a>
+        </header>
+        <section style="width:calc(100% - 48px);max-width:760px;margin:auto;padding:64px 0;text-align:center">
+          <p style="color:#9b7a3e;letter-spacing:.2em;font-size:12px">SSE 605268</p>
+          <h1 style="font-size:clamp(32px,8vw,64px);font-weight:500;line-height:1.12;margin:20px 0">The First Listed Enterprise In China's<br>Door &amp; Lock Industry</h1>
+          <nav aria-label="Main links" style="display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px">
+            <a href="/products/security-doors/" style="padding:13px 20px;border-radius:999px;background:#c8a96b;color:#221f20;text-decoration:none">Security Doors</a>
+            <a href="/products/smart-locks/" style="padding:13px 20px;border-radius:999px;background:#221f20;color:#fff;text-decoration:none">Smart Locks</a>
+            <a href="/partnership/" style="padding:13px 20px;border:1px solid #b8afa0;border-radius:999px;color:#221f20;text-decoration:none">Partnership</a>
+          </nav>
+          <p style="margin-top:32px;color:#756f65;font-size:14px">If the full page does not appear, <a href="/" style="color:#80622c">tap here to reload</a> or email <a href="mailto:inquiry@wonlyglobal.com" style="color:#80622c">inquiry@wonlyglobal.com</a>.</p>
+        </section>
+      </main>
+    </div>
+    <!-- WONLY home shell -->
+    <script>
+      (function () {
+        var root = document.getElementById("root");
+        var fallback = document.getElementById("static-fallback");
+        function hideFallbackWhenReady() {
+          if (root && root.textContent.trim().length > 0) {
+            fallback.hidden = true;
+            return true;
+          }
+          return false;
+        }
+        if (!hideFallbackWhenReady() && root && window.MutationObserver) {
+          var observer = new MutationObserver(function () {
+            if (hideFallbackWhenReady()) observer.disconnect();
+          });
+          observer.observe(root, { childList: true, subtree: true, characterData: true });
+        }
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

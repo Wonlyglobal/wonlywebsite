@@ -1,0 +1,57 @@
+{
+  "ar": {
+    "title":"قفل WONLY S80 الذكي | الجيل 4.0",
+    "lead":"استشعار الاقتراب وشاشة داخلية بحجم 5.0 بوصة",
+    "description":"يجمع S80 بين استشعار الاقتراب للدخول دون استخدام اليدين، والتعرّف ثلاثي الأبعاد على الوجه، وشاشة داخلية مقاس 5.0 بوصة مع اتصال مرئي. يدعم تطبيق WONLY عرض الفيديو وفتح القفل عن بُعد.",
+    "features":["استشعار الاقتراب","التعرّف ثلاثي الأبعاد على الوجه","معاينة الباب والاتصال المرئي","عرض الفيديو وفتح القفل عن بُعد"],
+    "access":["استشعار عن بُعد","التعرّف ثلاثي الأبعاد على الوجه","البصمة","رمز الدخول","بطاقة","مفتاح ميكانيكي","التطبيق"],
+    "finish":"ذهبي شوانوو","display":"5.0 بوصة",
+    "panelDimensions":"الارتفاع 445.1 مم، العرض الخارجي 79.4 مم، العرض الداخلي 83.9 مم، العرض الجانبي 58 مم",
+    "note":"يتطلب فتح الباب تلقائياً وحدة فتح اختيارية. أبعاد اللوحات لا تشمل المقابض.",
+    "labels":{"range":"الأقفال الذكية","features":"المزايا الرئيسية","access":"طرق فتح القفل","specs":"المواصفات","finish":"التشطيب","display":"الشاشة الداخلية","platform":"المنصة","thickness":"سماكة الباب","dimensions":"أبعاد اللوحات","diagram":"فتح مخطط الأبعاد (بالإنجليزية)","quote":"اطلب عرض سعر","related":"طرازات الجيل 4.0","installed":"قفل S80 مركّب على باب WONLY X70 Shunliu"}
+  },
+  "fr": {
+    "title":"Serrure intelligente WONLY S80 | Série 4.0",
+    "lead":"Détection d’approche et écran intérieur de 5,0 pouces",
+    "description":"La S80 associe détection d’approche mains libres, reconnaissance faciale 3D et écran intérieur de 5,0 pouces avec interphone vidéo. L’application WONLY permet de consulter la vidéo et de déverrouiller à distance.",
+    "features":["Détection d’approche","Reconnaissance faciale 3D","Judas et interphone vidéo","Vidéo et déverrouillage à distance"],
+    "access":["Détection à distance","Reconnaissance faciale 3D","Empreinte digitale","Code d’accès","Carte","Clé mécanique","Application"],
+    "finish":"Or Xuanwu","display":"5,0 pouces",
+    "panelDimensions":"Hauteur 445,1 mm, largeur extérieure 79,4 mm, largeur intérieure 83,9 mm, profil latéral 58 mm",
+    "note":"L’ouverture automatique de la porte nécessite un dispositif d’ouverture en option. Les dimensions des panneaux excluent les poignées.",
+    "labels":{"range":"Serrures intelligentes","features":"Fonctions clés","access":"Modes de déverrouillage","specs":"Caractéristiques","finish":"Finition","display":"Écran intérieur","platform":"Plateforme","thickness":"Épaisseur de porte","dimensions":"Dimensions des panneaux","diagram":"Ouvrir le plan coté (en anglais)","quote":"Demander un devis","related":"Modèles de la série 4.0","installed":"S80 installée sur une porte WONLY X70 Shunliu"}
+  },
+  "es": {
+    "title":"Cerradura inteligente WONLY S80 | Serie 4.0",
+    "lead":"Detección de aproximación y pantalla interior de 5,0 pulgadas",
+    "description":"S80 combina detección de aproximación manos libres, reconocimiento facial 3D y pantalla interior de 5,0 pulgadas con videoportero. La aplicación WONLY permite ver vídeo y desbloquear a distancia.",
+    "features":["Detección de aproximación","Reconocimiento facial 3D","Mirilla y videoportero","Vídeo y desbloqueo remoto"],
+    "access":["Detección a distancia","Reconocimiento facial 3D","Huella dactilar","Código de acceso","Tarjeta","Llave mecánica","Aplicación"],
+    "finish":"Oro Xuanwu","display":"5,0 pulgadas",
+    "panelDimensions":"Altura 445,1 mm, ancho exterior 79,4 mm, ancho interior 83,9 mm, perfil lateral 58 mm",
+    "note":"La apertura automática de la puerta requiere un dispositivo de apertura opcional. Las dimensiones de los paneles no incluyen las manillas.",
+    "labels":{"range":"Cerraduras inteligentes","features":"Funciones principales","access":"Métodos de desbloqueo","specs":"Especificaciones","finish":"Acabado","display":"Pantalla interior","platform":"Plataforma","thickness":"Grosor de puerta","dimensions":"Dimensiones de los paneles","diagram":"Abrir plano acotado (en inglés)","quote":"Solicitar cotización","related":"Modelos de la serie 4.0","installed":"S80 instalada en una puerta WONLY X70 Shunliu"}
+  },
+  "pt": {
+    "title":"Fechadura inteligente WONLY S80 | Série 4.0",
+    "lead":"Detecção de aproximação e tela interna de 5,0 polegadas",
+    "description":"A S80 combina detecção de aproximação sem uso das mãos, reconhecimento facial 3D e tela interna de 5,0 polegadas com interfone de vídeo. O aplicativo WONLY permite ver o vídeo e destravar remotamente.",
+    "features":["Detecção de aproximação","Reconhecimento facial 3D","Visor e interfone com vídeo","Vídeo e destravamento remoto"],
+    "access":["Detecção à distância","Reconhecimento facial 3D","Impressão digital","Código de acesso","Cartão","Chave mecânica","Aplicativo"],
+    "finish":"Dourado Xuanwu","display":"5,0 polegadas",
+    "panelDimensions":"Altura de 445,1 mm, largura externa de 79,4 mm, largura interna de 83,9 mm e perfil lateral de 58 mm",
+    "note":"A abertura automática da porta exige um dispositivo de abertura opcional. As dimensões dos painéis não incluem as maçanetas.",
+    "labels":{"range":"Fechaduras inteligentes","features":"Principais funções","access":"Métodos de destravamento","specs":"Especificações","finish":"Acabamento","display":"Tela interna","platform":"Plataforma","thickness":"Espessura da porta","dimensions":"Dimensões dos painéis","diagram":"Abrir desenho dimensional (em inglês)","quote":"Solicitar orçamento","related":"Modelos da série 4.0","installed":"S80 instalada em uma porta WONLY X70 Shunliu"}
+  },
+  "ru": {
+    "title":"Умный замок WONLY S80 | Серия 4.0",
+    "lead":"Распознавание приближения и внутренний экран 5,0 дюйма",
+    "description":"S80 сочетает бесконтактное распознавание приближения, 3D-распознавание лица и внутренний экран 5,0 дюйма с видеодомофоном. Приложение WONLY позволяет смотреть видео и открывать замок удалённо.",
+    "features":["Распознавание приближения","3D-распознавание лица","Видеоглазок и видеодомофон","Удалённый просмотр видео и открытие замка"],
+    "access":["Дистанционное распознавание","3D-распознавание лица","Отпечаток пальца","Код доступа","Карта","Механический ключ","Приложение"],
+    "finish":"Золото Сюаньу","display":"5,0 дюйма",
+    "panelDimensions":"Высота 445,1 мм, ширина внешней панели 79,4 мм, внутренней 83,9 мм, боковой профиль 58 мм",
+    "note":"Для автоматического открывания двери нужен опциональный привод. Размеры панелей указаны без ручек.",
+    "labels":{"range":"Умные замки","features":"Основные функции","access":"Способы открытия","specs":"Характеристики","finish":"Отделка","display":"Внутренний экран","platform":"Платформа","thickness":"Толщина двери","dimensions":"Размеры панелей","diagram":"Открыть чертёж (на английском)","quote":"Запросить предложение","related":"Модели серии 4.0","installed":"Замок S80 на двери WONLY X70 Shunliu"}
+  }
+}

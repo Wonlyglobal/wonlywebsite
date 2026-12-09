@@ -1,0 +1,71 @@
+name: GitHub migration build only
+
+on:
+  push:
+    branches:
+      - 'migration/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-migration-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Check TDK and routes
+        run: node scripts/check-tdk.mjs
+
+      - name: Sync published articles into sitemap
+        run: node scripts/sync-article-sitemap.mjs
+
+      - name: Check multilingual coverage and hreflang
+        run: node scripts/check-i18n.mjs
+
+      - name: Build production assets
+        env:
+          VITE_BASE: /
+        run: npm run build
+
+      - name: Install Chromium for prerendering
+        run: |
+          npm install --no-save playwright@^1.48
+          npx playwright install --with-deps chromium
+
+      - name: Prerender canonical routes
+        run: node scripts/prerender.mjs
+
+      - name: Audit static SEO HTML
+        run: node scripts/audit-prerender.mjs
+
+      - name: Validate artifact contents
+        run: |
+          test -f dist/index.html
+          test -f dist/robots.txt
+          test -f dist/sitemap.xml
+          test -d dist/assets
+
+      - name: Upload build artifact (no deployment)
+        uses: actions/upload-artifact@v4
+        with:
+          name: wonly-migration-${{ github.sha }}
+          path: dist
+          if-no-files-found: error
+          retention-days: 7
