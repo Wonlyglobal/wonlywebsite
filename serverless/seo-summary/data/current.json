@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
   "site": "wonlyglobal.com",
-  "generated_at": "2026-12-08T12:19:40.793Z",
+  "generated_at": "2026-12-09T13:34:06.846Z",
   "freshness": {
     "ga4": {
-      "through": "2026-12-07",
+      "through": "2026-12-08",
       "lag_days": 1,
       "status": "ok"
     },
     "gsc": {
-      "through": "2026-12-05",
+      "through": "2026-12-06",
       "lag_days": 3,
       "status": "ok"
     },
@@ -21,24 +21,24 @@
   "windows": {
     "7d": {
       "gsc": {
-        "clicks": 22,
-        "impressions": 1071,
-        "ctr": 0.02054154995331466,
-        "avg_position": 14.265172735760972
+        "clicks": 24,
+        "impressions": 1131,
+        "ctr": 0.021220159151193633,
+        "avg_position": 15.365163572060125
       },
       "ga4": {
-        "organic_sessions": 43
+        "organic_sessions": 36
       }
     },
     "28d": {
       "gsc": {
-        "clicks": 72,
-        "impressions": 3713,
-        "ctr": 0.019391327767304067,
-        "avg_position": 14.16994344196068
+        "clicks": 74,
+        "impressions": 3804,
+        "ctr": 0.019453207150368034,
+        "avg_position": 14.566246056782335
       },
       "ga4": {
-        "organic_sessions": 154
+        "organic_sessions": 150
       }
     }
   },
@@ -47,12 +47,12 @@
       "country": "ES",
       "gsc_7d": {
         "clicks": 3,
-        "impressions": 73,
-        "ctr": 0.0410958904109589,
-        "avg_position": 9.301369863013699
+        "impressions": 72,
+        "ctr": 0.041666666666666664,
+        "avg_position": 12.5
       },
       "ga4_7d": {
-        "organic_sessions": 3
+        "organic_sessions": 2
       },
       "status": "ok"
     },
@@ -60,9 +60,9 @@
       "country": "MX",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 28,
+        "impressions": 40,
         "ctr": 0,
-        "avg_position": 11.535714285714286
+        "avg_position": 23.1
       },
       "ga4_7d": {
         "organic_sessions": 0
@@ -72,8 +72,8 @@
   ],
   "funnel": {
     "organic_7d": {
-      "cta_click": 9,
-      "form_open": 10,
+      "cta_click": 5,
+      "form_open": 5,
       "form_start": 0,
       "inquiry_prompt_select": 0,
       "form_submit": 0,
@@ -84,7 +84,7 @@
     },
     "organic_28d": {
       "cta_click": 26,
-      "form_open": 30,
+      "form_open": 29,
       "form_start": 6,
       "inquiry_prompt_select": 6,
       "form_submit": 2,
@@ -94,19 +94,19 @@
       "contact_click": 4
     },
     "all_channels_7d": {
-      "cta_click": 22,
-      "form_open": 26,
-      "form_start": 4,
-      "inquiry_prompt_select": 5,
-      "form_submit": 2,
-      "generate_lead": 2,
+      "cta_click": 19,
+      "form_open": 20,
+      "form_start": 2,
+      "inquiry_prompt_select": 0,
+      "form_submit": 1,
+      "generate_lead": 1,
       "form_error": 1,
       "form_abandon": 0,
       "contact_click": 9
     },
     "all_channels_28d": {
-      "cta_click": 89,
-      "form_open": 111,
+      "cta_click": 95,
+      "form_open": 113,
       "form_start": 10,
       "inquiry_prompt_select": 11,
       "form_submit": 4,
@@ -122,15 +122,15 @@
       "role": "article",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 11,
         "ctr": 0,
-        "avg_position": 7.9
+        "avg_position": 8.181818181818182
       },
       "gsc_28d": {
         "clicks": 0,
-        "impressions": 30,
+        "impressions": 31,
         "ctr": 0,
-        "avg_position": 8.033333333333333
+        "avg_position": 8.129032258064516
       },
       "issues": []
     },
@@ -139,15 +139,15 @@
       "role": "article",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 47,
+        "impressions": 56,
         "ctr": 0,
-        "avg_position": 6.340425531914893
+        "avg_position": 6.017857142857143
       },
       "gsc_28d": {
         "clicks": 1,
-        "impressions": 86,
-        "ctr": 0.011627906976744186,
-        "avg_position": 7.395348837209302
+        "impressions": 95,
+        "ctr": 0.010526315789473684,
+        "avg_position": 7.105263157894737
       },
       "issues": []
     },
@@ -156,15 +156,15 @@
       "role": "commercial",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 10,
         "ctr": 0,
-        "avg_position": 27.5
+        "avg_position": 30.7
       },
       "gsc_28d": {
         "clicks": 0,
-        "impressions": 35,
+        "impressions": 37,
         "ctr": 0,
-        "avg_position": 47.02857142857143
+        "avg_position": 46.83783783783784
       },
       "issues": []
     },
@@ -224,9 +224,9 @@
       "latest": {
         "window": "7d",
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 11,
         "ctr": 0,
-        "avg_position": 7.9
+        "avg_position": 8.181818181818182
       },
       "decision": null
     },
@@ -250,9 +250,9 @@
       "latest": {
         "window": "7d",
         "clicks": 0,
-        "impressions": 47,
+        "impressions": 56,
         "ctr": 0,
-        "avg_position": 6.340425531914893
+        "avg_position": 6.017857142857143
       },
       "decision": null
     }
@@ -274,26 +274,26 @@
   "sources": [
     {
       "name": "GA4",
-      "captured_at": "2026-12-08T12:19:40.793Z",
-      "through": "2026-12-07",
+      "captured_at": "2026-12-09T13:34:06.846Z",
+      "through": "2026-12-08",
       "status": "ok"
     },
     {
       "name": "GSC",
-      "captured_at": "2026-12-08T12:19:40.793Z",
-      "through": "2026-12-05",
+      "captured_at": "2026-12-09T13:34:06.846Z",
+      "through": "2026-12-06",
       "status": "ok"
     },
     {
       "name": "SEMrush",
-      "captured_at": "2026-12-08T12:19:40.793Z",
+      "captured_at": "2026-12-09T13:34:06.846Z",
       "through": "2026-09-07",
       "status": "stale"
     },
     {
       "name": "production_audit",
-      "captured_at": "2026-12-08T12:19:40.793Z",
-      "through": "2026-12-08",
+      "captured_at": "2026-12-09T13:34:06.846Z",
+      "through": "2026-12-09",
       "status": "ok"
     }
   ]
