@@ -4,6 +4,7 @@ import type { Locale } from "@/lib/i18n";
 export type ArticleBlock =
   | { type: "p"; text: string }
   | { type: "h2"; text: string }
+  | { type: "h3"; text: string }
   | { type: "ul"; items: string[] };
 
 export type ArticleCategory = "Buying Guide" | "Technology" | "Market Insight" | "Company";
@@ -76,7 +77,10 @@ const mdToBlocks = (md: string): ArticleBlock[] => {
       if (items.length) { blocks.push({ type: "ul", items }); items = []; }
     };
     for (const line of lines) {
-      if (/^##\s+/.test(line)) {
+      if (/^###\s+/.test(line)) {
+        flushItems();
+        blocks.push({ type: "h3", text: line.replace(/^###\s+/, "") });
+      } else if (/^##\s+/.test(line)) {
         flushItems();
         blocks.push({ type: "h2", text: line.replace(/^##\s+/, "") });
       } else if (/^[-*]\s+/.test(line)) {
@@ -121,7 +125,7 @@ const ALL_ARTICLES: (Article & { locale: Locale })[] = Object.entries(RAW)
       locale: (localeMatch?.[1] as Locale | undefined) ?? "en",
     };
   })
-  .filter((a): a is Article => !!a && !!a.slug && !!a.date);
+  .filter((a): a is Article & { locale: Locale } => !!a && !!a.slug && !!a.date);
 
 // Freeze visibility to the deployed build, matching its static HTML and sitemap.
 // A visitor's clock must never publish an article before a verified rebuild.

@@ -1,14 +1,16 @@
 ---
 slug: "security-door-ratings-and-certifications"
-title: "Grados y certificaciones de puertas de seguridad para importación"
-seoTitle: "Grados de puertas de seguridad y niveles de protección | WONLY"
-description: "Explicación de EN 1627 RC2–RC6, grados chinos GB 17565 y resistencia al fuego para elegir la protección adecuada."
+title: "Cómo verificar los grados de una puerta de seguridad antes de importar"
+seoTitle: "Grados de puertas de seguridad: lista de verificación | WONLY"
+description: "Compruebe el conjunto ensayado, el alcance del informe, el marco, los herrajes y la instalación. Separe la resistencia al robo de la clasificación contra incendios."
 category: "Buying Guide"
 date: "2026-04-02"
 dateLabel: "2 de abril de 2026"
+modifiedDate: "2026-12-01"
+modifiedDateLabel: "Fuentes revisadas: 1 de diciembre de 2026"
 readMins: 7
 cover: "images/articles/security-door-rating-test.webp"
-excerpt: "EN 1627 RC2–RC6, GB 17565 y resistencia al fuego explicados para importadores y compradores de proyectos."
+excerpt: "Lista práctica para relacionar el grado con la configuración ensayada, el pliego del proyecto y el mercado de destino."
 keywords:
   - "grados puertas de seguridad"
   - "EN 1627 RC2 RC3 RC4"
@@ -17,47 +19,44 @@ keywords:
   - "clase resistencia al robo"
 ---
 
-Al comparar puertas de seguridad surge una pregunta antes del precio, acabado o plazo: ¿qué nivel real ofrece? Un grado solo significa algo cuando se prueba de forma independiente. Esta guía explica los niveles relevantes para importadores, promotores y compradores de proyectos.
+No existe un grado «mejor» para todos los proyectos. Defina la clase exigida por el pliego o la autoridad responsable y compruebe que el certificado y el informe cubren el conjunto ofertado: hoja, marco, herrajes, dimensiones y condiciones de instalación. El grado solo sirve si su alcance coincide con la configuración suministrada.
 
-## Por qué existen los grados de seguridad
+Solicite el número del informe, el laboratorio, el modelo y configuración ensayados, la edición de la norma, la clasificación, las limitaciones y las variantes permitidas. El diseñador responsable o la autoridad local debe confirmar que las pruebas son válidas en el mercado de destino.
 
-Un grado mide en laboratorio cuánto tiempo y qué herramientas resiste una puerta; no es una afirmación comercial. Dos normas dominan el suministro internacional: EN 1627 en Europa y muchos mercados de exportación, y GB 17565 en China. El fuego se ensaya aparte.
+## Qué indica EN 1627 al comprador
 
-## EN 1627: clases de resistencia RC2–RC6
+BSI indica que BS EN 1627:2021 cubre requisitos y clasificación de resistencia al robo para conjuntos de puertas peatonales, ventanas, muros cortina, rejas y persianas. Las clases RC pertenecen a esa norma; no deben convertirse en una promesa general de resistencia durante un número fijo de minutos en un robo real. Revise las condiciones del ensayo y el alcance del producto. Consulte la [comparación EN 1627 RC2, RC3 y RC4](/es/insights/en-1627-rc2-rc3-rc4-security-door-grades/) y confirme que el informe identifica el conjunto ofertado.
 
-EN 1627 define RC1 a RC6 según el atacante, las herramientas y el tiempo mínimo:
+## Cómo comprobar una declaración GB 17565
 
-- RC2: ladrón ocasional con destornillador y alicates, unos 3 minutos; apartamentos y vivienda de bajo riesgo.
-- RC3: ladrón experimentado con palanca, unos 5 minutos; villas y plantas bajas.
-- RC4: atacante preparado con sierra, martillo y taladro inalámbrico, unos 10 minutos; vivienda de alto valor y comercio ligero.
-- RC5: herramientas eléctricas, unos 15 minutos; edificios comerciales e institucionales.
-- RC6: herramientas eléctricas pesadas, unos 20 minutos; bancos, bóvedas y lugares de alta seguridad.
+Solicite la edición de GB 17565, el informe o certificado completo, el grado y la entidad emisora. Compare el producto, el marco, la cerradura y las dimensiones con la oferta. No dé por equivalentes un grado GB y una clase RC de EN 1627 sin un documento de proyecto aprobado.
 
-RC2–RC3 es el punto práctico para la mayoría de proyectos residenciales; RC4 o superior se especifica en aplicaciones comerciales, institucionales y de alto riesgo.
+## La clasificación contra incendios requiere pruebas distintas
 
-Consulte la [comparación detallada EN 1627 entre RC2, RC3 y RC4](/insights/en-1627-rc2-rc3-rc4-security-door-grades) para relacionar herramientas, tiempo de ensayo y uso de cada hueco. Para compras regionales, revise también [puertas de seguridad para proyectos en México](/global/mexico/security-doors).
+EN 1634-1 es un método de ensayo de resistencia al fuego y EN 13501-2 se utiliza para clasificar en el marco europeo. E, I y EI describen criterios distintos. Una declaración «EI 60» requiere un informe aplicable al conjunto completo y a su campo de aplicación; no es un requisito universal. Consulte la [guía de certificación de puertas cortafuego](/es/insights/fire-door-certifications-en-1634-ul-10c/) y la [lista EI60](/es/insights/ei60-fire-door-specification/). Confirme los requisitos locales con el diseñador o autoridad competente; para México, revise también la [ruta de proyectos en México](/global/mexico/security-doors).
 
-## GB 17565: grados chinos de puertas de seguridad
+## Lista de verificación del conjunto
 
-GB 17565 clasifica las puertas A, B, C y D según el tiempo neto necesario para penetrarlas; la clase A resiste más. Un fabricante chino reputado puede suministrar certificación GB 17565 y EN 1627, y el comprador internacional debería solicitar ambas.
+- Relacione el informe con el modelo, hoja, marco, herrajes, juntas y dimensiones ofertados.
+- Compruebe soporte, sentido de apertura y método de instalación.
+- Registre emisor, número y fecha del informe, edición de la norma, clasificación y alcance.
+- Obtenga confirmación escrita de sustituciones o variaciones permitidas antes de aprobarlas.
+- Separe las pruebas de robo, fuego, acústica, intemperie y ciclos: una no demuestra las demás.
 
-## La resistencia al fuego es independiente
-
-Una puerta puede resistir robo y fuego, pero son pruebas diferentes. EN 1634-1 o UL 10C mide integridad y aislamiento durante 30, 60, 90 o 120 minutos. Hoteles, hospitales, pasillos de apartamentos y edificios públicos suelen exigir 60–90 minutos además de seguridad.
-
-## Más allá de la clase: qué hace que resista
-
-- Grado de cerradura y cilindro, con protección contra perforación y bumping.
-- Cierre multipunto que engancha el marco y resiste la palanca.
-- Resistencia de marco y bisagras; una hoja fuerte sobre un marco débil falla.
-- Prueba de ciclos; una puerta de calidad supera 200.000 aperturas y cierres.
-
-## Clasificación y ensayos de WONLY
-
-WONLY fabrica desde 1996 y cotiza en Shanghái (605268), con más de 1.000 patentes. Sus puertas alcanzan clase A GB 17565, 90 minutos EN 1634, más de 200.000 ciclos y ensayos de intrusión. Cuentan con ISO 9001, ISO 14001, CE, UL, CMA y CSPA; algunas series ofrecen viento clase 12 y STC 35+.
+Si el informe no identifica la configuración ofertada, considere la declaración sin verificar. Envíe el mercado, cuadro de huecos y clases requeridas mediante la [página de consultas de proyectos de WONLY](/es/contact/) o consulte la [gama de puertas de seguridad](/es/products/security-doors/).
 
 ## Preguntas frecuentes
 
-¿Qué clase es habitual en viviendas? RC2 para apartamentos y RC3 para villas y plantas bajas.
+### ¿Qué grado debo especificar?
+Use el indicado en el pliego o confirmado por el diseñador o autoridad responsable y compruebe que el informe cubre el conjunto y la instalación propuestos.
 
-¿Puede una puerta resistir fuego y robo? Sí, una puerta bien diseñada puede llevar EN 1627 y EN 1634 simultáneamente.
+### ¿Son equivalentes GB 17565 y las clases RC de EN 1627?
+No presuponga equivalencia: son sistemas distintos. Use una comparación documentada solo cuando la autoridad del proyecto la acepte.
+
+### ¿Puede un conjunto clasificarse contra robo y fuego?
+Puede contar con pruebas para ambas prestaciones, pero cada declaración requiere ensayos propios aplicables a la misma configuración.
+
+## Fuentes
+- [BSI: alcance y edición de BS EN 1627:2021](https://landingpage.bsigroup.com/LandingPage/Undated?UPI=000000000030275060)
+- [Decisión de la Comisión Europea sobre clasificación de resistencia al fuego](https://www.legislation.gov.uk/eudn/2000/367/annex/division/2/data.xht?view=snippet&wrap=true)
+- [Guía de seguridad contra incendios del Gobierno británico](https://www.gov.uk/government/publications/fire-safety-risk-assessment-offices-and-shops/fire-safety-risk-assessment-offices-and-shops-accessible) (ejemplo del Reino Unido; los requisitos varían por jurisdicción).
