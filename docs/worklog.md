@@ -385,3 +385,4 @@
 2026-12-11 | 部署与工程:按用户授权发布 `/security-door-manufacturer/` AEO FAQ；仅更新该路由静态 HTML 与版本化 JS 模块，保留现有 SEO 元数据及共享资源，未覆盖其他页面。独立 ECS release 原子切换成功，目标页 HTTPS 回环 HTTP 200，FAQ 正文与 FAQPage JSON-LD 已输出，引用脚本全部 HTTP 200；旧 release 保留可回滚，源码尚未提交或推送。
 2026-12-11 | 内容与AEO:修正文章 Markdown 三级标题语义，并为安防门评级指南六语页面从可见 FAQ 自动生成 FAQPage JSON-LD；`tsc --noEmit`、生产构建通过，六个目标路由预渲染成功，逐页核验均含 3 条 FAQPage 项目及 6 个三级标题。部署尝试期间 ECS Workbench SSH 会话断开，恢复后长文本传输校验不可靠；未创建或切换线上 release，正式站保持原版本，源码未提交/推送；GSC/GA4 与 AI 引用效果未获取。
 2026-12-11 | 部署与工程:修复并上线《Security Door Ratings & Certifications》六语文章的三级标题显示与 FAQ 结构化数据；独立 ECS release 原子切换，旧 release 保留回滚。Nginx 运行正常，英文及西/法/葡/俄/阿语六个 HTTPS 回环路由均 HTTP 200、各含 3 条 FAQ，增强脚本 HTTP 200；nginx 配置检查通过。仅部署本次定向补丁，源码尚未提交/推送，未改 DNS。
+2026-12-11 | 部署与工程补充:FAQ 六语修复源码及工作日志已提交为 `b1fdc37` 并推送至 GitHub 分支 `codex/remove-oem-odm-homepage`；仅包含六语评级指南、文章渲染/JSON-LD代码及工作日志，其他本地 SEO/CMS 改动未纳入。
