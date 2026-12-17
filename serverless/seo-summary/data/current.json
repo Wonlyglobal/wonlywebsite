@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
   "site": "wonlyglobal.com",
-  "generated_at": "2026-12-16T12:51:27.329Z",
+  "generated_at": "2026-12-17T07:43:32.479Z",
   "freshness": {
     "ga4": {
-      "through": "2026-12-15",
+      "through": "2026-12-16",
       "lag_days": 1,
       "status": "ok"
     },
     "gsc": {
-      "through": "2026-12-13",
+      "through": "2026-12-14",
       "lag_days": 3,
       "status": "ok"
     },
@@ -21,24 +21,24 @@
   "windows": {
     "7d": {
       "gsc": {
-        "clicks": 13,
-        "impressions": 1187,
-        "ctr": 0.010951979780960405,
-        "avg_position": 15.58803706823926
+        "clicks": 15,
+        "impressions": 1179,
+        "ctr": 0.01272264631043257,
+        "avg_position": 14.578456318914334
       },
       "ga4": {
-        "organic_sessions": 44
+        "organic_sessions": 45
       }
     },
     "28d": {
       "gsc": {
-        "clicks": 69,
-        "impressions": 4242,
-        "ctr": 0.016265912305516265,
-        "avg_position": 15.43022159358793
+        "clicks": 67,
+        "impressions": 4293,
+        "ctr": 0.015606801770323782,
+        "avg_position": 15.374796179827626
       },
       "ga4": {
-        "organic_sessions": 155
+        "organic_sessions": 161
       }
     }
   },
@@ -47,9 +47,9 @@
       "country": "ES",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 90,
+        "impressions": 104,
         "ctr": 0,
-        "avg_position": 8.8
+        "avg_position": 8.298076923076923
       },
       "ga4_7d": {
         "organic_sessions": 0
@@ -60,9 +60,9 @@
       "country": "MX",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 21,
+        "impressions": 19,
         "ctr": 0,
-        "avg_position": 12.714285714285714
+        "avg_position": 13.210526315789474
       },
       "ga4_7d": {
         "organic_sessions": 0
@@ -72,30 +72,30 @@
   ],
   "funnel": {
     "organic_7d": {
-      "cta_click": 10,
-      "form_open": 20,
+      "cta_click": 17,
+      "form_open": 24,
       "form_start": 0,
       "inquiry_prompt_select": 0,
       "form_submit": 0,
       "generate_lead": 0,
       "form_error": 0,
       "form_abandon": 0,
-      "contact_click": 1
+      "contact_click": 2
     },
     "organic_28d": {
-      "cta_click": 31,
-      "form_open": 43,
+      "cta_click": 39,
+      "form_open": 49,
       "form_start": 4,
       "inquiry_prompt_select": 6,
       "form_submit": 1,
       "generate_lead": 1,
       "form_error": 0,
       "form_abandon": 2,
-      "contact_click": 5
+      "contact_click": 7
     },
     "all_channels_7d": {
-      "cta_click": 33,
-      "form_open": 59,
+      "cta_click": 41,
+      "form_open": 66,
       "form_start": 1,
       "inquiry_prompt_select": 1,
       "form_submit": 0,
@@ -105,15 +105,15 @@
       "contact_click": 3
     },
     "all_channels_28d": {
-      "cta_click": 119,
-      "form_open": 158,
+      "cta_click": 131,
+      "form_open": 172,
       "form_start": 9,
       "inquiry_prompt_select": 12,
       "form_submit": 3,
       "generate_lead": 3,
       "form_error": 1,
       "form_abandon": 2,
-      "contact_click": 16
+      "contact_click": 18
     }
   },
   "pages": [
@@ -122,15 +122,15 @@
       "role": "article",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 36,
+        "impressions": 35,
         "ctr": 0,
-        "avg_position": 5.111111111111111
+        "avg_position": 7.885714285714286
       },
       "gsc_28d": {
         "clicks": 0,
-        "impressions": 56,
+        "impressions": 61,
         "ctr": 0,
-        "avg_position": 6.196428571428571
+        "avg_position": 7.672131147540983
       },
       "issues": []
     },
@@ -139,15 +139,15 @@
       "role": "article",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 28,
+        "impressions": 27,
         "ctr": 0,
-        "avg_position": 7.178571428571429
+        "avg_position": 11.592592592592593
       },
       "gsc_28d": {
         "clicks": 0,
-        "impressions": 108,
+        "impressions": 113,
         "ctr": 0,
-        "avg_position": 6.842592592592593
+        "avg_position": 7.920353982300885
       },
       "issues": []
     },
@@ -156,9 +156,9 @@
       "role": "commercial",
       "gsc_7d": {
         "clicks": 1,
-        "impressions": 16,
-        "ctr": 0.0625,
-        "avg_position": 25.5625
+        "impressions": 15,
+        "ctr": 0.06666666666666667,
+        "avg_position": 27.2
       },
       "gsc_28d": {
         "clicks": 1,
@@ -224,9 +224,9 @@
       "latest": {
         "window": "7d",
         "clicks": 0,
-        "impressions": 36,
+        "impressions": 35,
         "ctr": 0,
-        "avg_position": 5.111111111111111
+        "avg_position": 7.885714285714286
       },
       "decision": null
     },
@@ -250,9 +250,9 @@
       "latest": {
         "window": "7d",
         "clicks": 0,
-        "impressions": 28,
+        "impressions": 27,
         "ctr": 0,
-        "avg_position": 7.178571428571429
+        "avg_position": 11.592592592592593
       },
       "decision": null
     }
@@ -274,26 +274,26 @@
   "sources": [
     {
       "name": "GA4",
-      "captured_at": "2026-12-16T12:51:27.329Z",
-      "through": "2026-12-15",
+      "captured_at": "2026-12-17T07:43:32.479Z",
+      "through": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "GSC",
-      "captured_at": "2026-12-16T12:51:27.329Z",
-      "through": "2026-12-13",
+      "captured_at": "2026-12-17T07:43:32.479Z",
+      "through": "2026-12-14",
       "status": "ok"
     },
     {
       "name": "SEMrush",
-      "captured_at": "2026-12-16T12:51:27.329Z",
+      "captured_at": "2026-12-17T07:43:32.479Z",
       "through": "2026-09-07",
       "status": "stale"
     },
     {
       "name": "production_audit",
-      "captured_at": "2026-12-16T12:51:27.329Z",
-      "through": "2026-12-16",
+      "captured_at": "2026-12-17T07:43:32.479Z",
+      "through": "2026-12-17",
       "status": "ok"
     }
   ]
