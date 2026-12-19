@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
   "site": "wonlyglobal.com",
-  "generated_at": "2026-12-18T07:08:40.792Z",
+  "generated_at": "2026-12-19T06:54:14.676Z",
   "freshness": {
     "ga4": {
-      "through": "2026-12-17",
+      "through": "2026-12-18",
       "lag_days": 1,
       "status": "ok"
     },
     "gsc": {
-      "through": "2026-12-15",
+      "through": "2026-12-16",
       "lag_days": 3,
       "status": "ok"
     },
@@ -22,20 +22,20 @@
     "7d": {
       "gsc": {
         "clicks": 16,
-        "impressions": 1179,
-        "ctr": 0.013570822731128074,
-        "avg_position": 13.675996607294318
+        "impressions": 1151,
+        "ctr": 0.013900955690703735,
+        "avg_position": 13.006081668114684
       },
       "ga4": {
-        "organic_sessions": 38
+        "organic_sessions": 36
       }
     },
     "28d": {
       "gsc": {
-        "clicks": 68,
-        "impressions": 4323,
-        "ctr": 0.015729817256534814,
-        "avg_position": 15.29354614850798
+        "clicks": 67,
+        "impressions": 4313,
+        "ctr": 0.01553443079063297,
+        "avg_position": 15.35706005100858
       },
       "ga4": {
         "organic_sessions": 162
@@ -47,9 +47,9 @@
       "country": "ES",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 124,
+        "impressions": 121,
         "ctr": 0,
-        "avg_position": 8.685483870967742
+        "avg_position": 7.537190082644628
       },
       "ga4_7d": {
         "organic_sessions": 0
@@ -60,9 +60,9 @@
       "country": "MX",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 18,
+        "impressions": 19,
         "ctr": 0,
-        "avg_position": 10.555555555555555
+        "avg_position": 8.052631578947368
       },
       "ga4_7d": {
         "organic_sessions": 0
@@ -72,8 +72,8 @@
   ],
   "funnel": {
     "organic_7d": {
-      "cta_click": 15,
-      "form_open": 19,
+      "cta_click": 14,
+      "form_open": 18,
       "form_start": 0,
       "inquiry_prompt_select": 0,
       "form_submit": 0,
@@ -94,8 +94,8 @@
       "contact_click": 7
     },
     "all_channels_7d": {
-      "cta_click": 31,
-      "form_open": 52,
+      "cta_click": 27,
+      "form_open": 45,
       "form_start": 0,
       "inquiry_prompt_select": 0,
       "form_submit": 0,
@@ -124,13 +124,13 @@
         "clicks": 0,
         "impressions": 34,
         "ctr": 0,
-        "avg_position": 7.9411764705882355
+        "avg_position": 8.088235294117647
       },
       "gsc_28d": {
         "clicks": 0,
-        "impressions": 62,
+        "impressions": 67,
         "ctr": 0,
-        "avg_position": 7.532258064516129
+        "avg_position": 7.313432835820896
       },
       "issues": []
     },
@@ -139,15 +139,15 @@
       "role": "article",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 21,
+        "impressions": 23,
         "ctr": 0,
-        "avg_position": 13.619047619047619
+        "avg_position": 12.565217391304348
       },
       "gsc_28d": {
         "clicks": 0,
-        "impressions": 110,
+        "impressions": 108,
         "ctr": 0,
-        "avg_position": 7.9
+        "avg_position": 7.62962962962963
       },
       "issues": []
     },
@@ -158,13 +158,13 @@
         "clicks": 1,
         "impressions": 16,
         "ctr": 0.0625,
-        "avg_position": 25.9375
+        "avg_position": 22.4375
       },
       "gsc_28d": {
-        "clicks": 1,
-        "impressions": 49,
-        "ctr": 0.02040816326530612,
-        "avg_position": 43.12244897959184
+        "clicks": 2,
+        "impressions": 45,
+        "ctr": 0.044444444444444446,
+        "avg_position": 39.666666666666664
       },
       "issues": []
     },
@@ -226,7 +226,7 @@
         "clicks": 0,
         "impressions": 34,
         "ctr": 0,
-        "avg_position": 7.9411764705882355
+        "avg_position": 8.088235294117647
       },
       "decision": null
     },
@@ -250,9 +250,9 @@
       "latest": {
         "window": "7d",
         "clicks": 0,
-        "impressions": 21,
+        "impressions": 23,
         "ctr": 0,
-        "avg_position": 13.619047619047619
+        "avg_position": 12.565217391304348
       },
       "decision": null
     }
@@ -274,26 +274,26 @@
   "sources": [
     {
       "name": "GA4",
-      "captured_at": "2026-12-18T07:08:40.792Z",
-      "through": "2026-12-17",
+      "captured_at": "2026-12-19T06:54:14.676Z",
+      "through": "2026-12-18",
       "status": "ok"
     },
     {
       "name": "GSC",
-      "captured_at": "2026-12-18T07:08:40.792Z",
-      "through": "2026-12-15",
+      "captured_at": "2026-12-19T06:54:14.676Z",
+      "through": "2026-12-16",
       "status": "ok"
     },
     {
       "name": "SEMrush",
-      "captured_at": "2026-12-18T07:08:40.792Z",
+      "captured_at": "2026-12-19T06:54:14.676Z",
       "through": "2026-09-07",
       "status": "stale"
     },
     {
       "name": "production_audit",
-      "captured_at": "2026-12-18T07:08:40.792Z",
-      "through": "2026-12-18",
+      "captured_at": "2026-12-19T06:54:14.676Z",
+      "through": "2026-12-19",
       "status": "ok"
     }
   ]

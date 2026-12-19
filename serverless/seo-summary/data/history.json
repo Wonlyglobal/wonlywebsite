@@ -25837,6 +25837,306 @@
           "status": "ok"
         }
       ]
+    },
+    {
+      "schema_version": "1.0",
+      "site": "wonlyglobal.com",
+      "generated_at": "2026-12-19T06:54:14.676Z",
+      "freshness": {
+        "ga4": {
+          "through": "2026-12-18",
+          "lag_days": 1,
+          "status": "ok"
+        },
+        "gsc": {
+          "through": "2026-12-16",
+          "lag_days": 3,
+          "status": "ok"
+        },
+        "semrush": {
+          "through": "2026-09-07",
+          "status": "stale"
+        }
+      },
+      "windows": {
+        "7d": {
+          "gsc": {
+            "clicks": 16,
+            "impressions": 1151,
+            "ctr": 0.013900955690703735,
+            "avg_position": 13.006081668114684
+          },
+          "ga4": {
+            "organic_sessions": 36
+          }
+        },
+        "28d": {
+          "gsc": {
+            "clicks": 67,
+            "impressions": 4313,
+            "ctr": 0.01553443079063297,
+            "avg_position": 15.35706005100858
+          },
+          "ga4": {
+            "organic_sessions": 162
+          }
+        }
+      },
+      "markets": [
+        {
+          "country": "ES",
+          "gsc_7d": {
+            "clicks": 0,
+            "impressions": 121,
+            "ctr": 0,
+            "avg_position": 7.537190082644628
+          },
+          "ga4_7d": {
+            "organic_sessions": 0
+          },
+          "status": "ok"
+        },
+        {
+          "country": "MX",
+          "gsc_7d": {
+            "clicks": 0,
+            "impressions": 19,
+            "ctr": 0,
+            "avg_position": 8.052631578947368
+          },
+          "ga4_7d": {
+            "organic_sessions": 0
+          },
+          "status": "ok"
+        }
+      ],
+      "funnel": {
+        "organic_7d": {
+          "cta_click": 14,
+          "form_open": 18,
+          "form_start": 0,
+          "inquiry_prompt_select": 0,
+          "form_submit": 0,
+          "generate_lead": 0,
+          "form_error": 0,
+          "form_abandon": 0,
+          "contact_click": 2
+        },
+        "organic_28d": {
+          "cta_click": 39,
+          "form_open": 50,
+          "form_start": 4,
+          "inquiry_prompt_select": 6,
+          "form_submit": 1,
+          "generate_lead": 1,
+          "form_error": 0,
+          "form_abandon": 2,
+          "contact_click": 7
+        },
+        "all_channels_7d": {
+          "cta_click": 27,
+          "form_open": 45,
+          "form_start": 0,
+          "inquiry_prompt_select": 0,
+          "form_submit": 0,
+          "generate_lead": 0,
+          "form_error": 0,
+          "form_abandon": 0,
+          "contact_click": 3
+        },
+        "all_channels_28d": {
+          "cta_click": 131,
+          "form_open": 172,
+          "form_start": 9,
+          "inquiry_prompt_select": 12,
+          "form_submit": 3,
+          "generate_lead": 3,
+          "form_error": 1,
+          "form_abandon": 2,
+          "contact_click": 19
+        }
+      },
+      "pages": [
+        {
+          "path": "/insights/cylindrical-lock-core-vs-standard-cylinder/",
+          "role": "article",
+          "gsc_7d": {
+            "clicks": 0,
+            "impressions": 34,
+            "ctr": 0,
+            "avg_position": 8.088235294117647
+          },
+          "gsc_28d": {
+            "clicks": 0,
+            "impressions": 67,
+            "ctr": 0,
+            "avg_position": 7.313432835820896
+          },
+          "issues": []
+        },
+        {
+          "path": "/insights/en-1627-rc2-rc3-rc4-security-door-grades/",
+          "role": "article",
+          "gsc_7d": {
+            "clicks": 0,
+            "impressions": 23,
+            "ctr": 0,
+            "avg_position": 12.565217391304348
+          },
+          "gsc_28d": {
+            "clicks": 0,
+            "impressions": 108,
+            "ctr": 0,
+            "avg_position": 7.62962962962963
+          },
+          "issues": []
+        },
+        {
+          "path": "/security-door-manufacturer/",
+          "role": "commercial",
+          "gsc_7d": {
+            "clicks": 1,
+            "impressions": 16,
+            "ctr": 0.0625,
+            "avg_position": 22.4375
+          },
+          "gsc_28d": {
+            "clicks": 2,
+            "impressions": 45,
+            "ctr": 0.044444444444444446,
+            "avg_position": 39.666666666666664
+          },
+          "issues": []
+        },
+        {
+          "path": "/global/mexico/security-doors/",
+          "role": "commercial",
+          "gsc_7d": {
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "avg_position": null
+          },
+          "gsc_28d": {
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "avg_position": null
+          },
+          "issues": []
+        },
+        {
+          "path": "/es/global/mexico/security-doors/",
+          "role": "commercial",
+          "gsc_7d": {
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "avg_position": null
+          },
+          "gsc_28d": {
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "avg_position": null
+          },
+          "issues": []
+        }
+      ],
+      "experiments": [
+        {
+          "id": "lock-core-snippet-20260923",
+          "target_paths": [
+            "/insights/cylindrical-lock-core-vs-standard-cylinder/"
+          ],
+          "hypothesis": "Expanded comparison coverage and a clearer snippet can improve qualified organic CTR.",
+          "status": "observing_7d",
+          "baseline": {
+            "window": "28d",
+            "clicks": 0,
+            "impressions": 95,
+            "ctr": 0,
+            "avg_position": 8.9
+          },
+          "launched_at": "2026-09-23T08:00:00+08:00",
+          "observe_7d_at": "2026-09-30T08:00:00+08:00",
+          "observe_14d_at": "2026-10-07T08:00:00+08:00",
+          "latest": {
+            "window": "7d",
+            "clicks": 0,
+            "impressions": 34,
+            "ctr": 0,
+            "avg_position": 8.088235294117647
+          },
+          "decision": null
+        },
+        {
+          "id": "en1627-proof-checklist-20260923",
+          "target_paths": [
+            "/insights/en-1627-rc2-rc3-rc4-security-door-grades/"
+          ],
+          "hypothesis": "A complete certification checklist can improve relevance and qualified clicks for EN 1627 comparisons.",
+          "status": "observing_7d",
+          "baseline": {
+            "window": "28d",
+            "clicks": 0,
+            "impressions": 100,
+            "ctr": 0,
+            "avg_position": 10.2
+          },
+          "launched_at": "2026-09-23T08:00:00+08:00",
+          "observe_7d_at": "2026-09-30T08:00:00+08:00",
+          "observe_14d_at": "2026-10-07T08:00:00+08:00",
+          "latest": {
+            "window": "7d",
+            "clicks": 0,
+            "impressions": 23,
+            "ctr": 0,
+            "avg_position": 12.565217391304348
+          },
+          "decision": null
+        }
+      ],
+      "competitors": [
+        "hormann.com",
+        "dierre.com",
+        "oikos.it",
+        "kaadas.com",
+        "cdfdistributors.com"
+      ],
+      "gaps": [
+        {
+          "field": "freshness.semrush",
+          "reason": "data_lag",
+          "since": "2026-09-07T00:00:00Z"
+        }
+      ],
+      "sources": [
+        {
+          "name": "GA4",
+          "captured_at": "2026-12-19T06:54:14.676Z",
+          "through": "2026-12-18",
+          "status": "ok"
+        },
+        {
+          "name": "GSC",
+          "captured_at": "2026-12-19T06:54:14.676Z",
+          "through": "2026-12-16",
+          "status": "ok"
+        },
+        {
+          "name": "SEMrush",
+          "captured_at": "2026-12-19T06:54:14.676Z",
+          "through": "2026-09-07",
+          "status": "stale"
+        },
+        {
+          "name": "production_audit",
+          "captured_at": "2026-12-19T06:54:14.676Z",
+          "through": "2026-12-19",
+          "status": "ok"
+        }
+      ]
     }
   ]
 }
