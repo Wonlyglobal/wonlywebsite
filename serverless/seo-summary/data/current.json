@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
   "site": "wonlyglobal.com",
-  "generated_at": "2026-12-19T06:54:14.676Z",
+  "generated_at": "2026-12-20T07:02:42.862Z",
   "freshness": {
     "ga4": {
-      "through": "2026-12-18",
+      "through": "2026-12-19",
       "lag_days": 1,
       "status": "ok"
     },
     "gsc": {
-      "through": "2026-12-16",
+      "through": "2026-12-17",
       "lag_days": 3,
       "status": "ok"
     },
@@ -22,23 +22,23 @@
     "7d": {
       "gsc": {
         "clicks": 16,
-        "impressions": 1151,
-        "ctr": 0.013900955690703735,
-        "avg_position": 13.006081668114684
+        "impressions": 1104,
+        "ctr": 0.014492753623188406,
+        "avg_position": 12.968297101449275
       },
       "ga4": {
-        "organic_sessions": 36
+        "organic_sessions": 47
       }
     },
     "28d": {
       "gsc": {
-        "clicks": 67,
-        "impressions": 4313,
-        "ctr": 0.01553443079063297,
-        "avg_position": 15.35706005100858
+        "clicks": 69,
+        "impressions": 4351,
+        "ctr": 0.015858423350953804,
+        "avg_position": 15.279935646977707
       },
       "ga4": {
-        "organic_sessions": 162
+        "organic_sessions": 172
       }
     }
   },
@@ -47,9 +47,9 @@
       "country": "ES",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 121,
+        "impressions": 106,
         "ctr": 0,
-        "avg_position": 7.537190082644628
+        "avg_position": 7.613207547169812
       },
       "ga4_7d": {
         "organic_sessions": 0
@@ -62,7 +62,7 @@
         "clicks": 0,
         "impressions": 19,
         "ctr": 0,
-        "avg_position": 8.052631578947368
+        "avg_position": 8.736842105263158
       },
       "ga4_7d": {
         "organic_sessions": 0
@@ -72,8 +72,8 @@
   ],
   "funnel": {
     "organic_7d": {
-      "cta_click": 14,
-      "form_open": 18,
+      "cta_click": 13,
+      "form_open": 17,
       "form_start": 0,
       "inquiry_prompt_select": 0,
       "form_submit": 0,
@@ -83,8 +83,8 @@
       "contact_click": 2
     },
     "organic_28d": {
-      "cta_click": 39,
-      "form_open": 50,
+      "cta_click": 40,
+      "form_open": 51,
       "form_start": 4,
       "inquiry_prompt_select": 6,
       "form_submit": 1,
@@ -94,8 +94,8 @@
       "contact_click": 7
     },
     "all_channels_7d": {
-      "cta_click": 27,
-      "form_open": 45,
+      "cta_click": 28,
+      "form_open": 47,
       "form_start": 0,
       "inquiry_prompt_select": 0,
       "form_submit": 0,
@@ -105,8 +105,8 @@
       "contact_click": 3
     },
     "all_channels_28d": {
-      "cta_click": 131,
-      "form_open": 172,
+      "cta_click": 133,
+      "form_open": 176,
       "form_start": 9,
       "inquiry_prompt_select": 12,
       "form_submit": 3,
@@ -121,16 +121,16 @@
       "path": "/insights/cylindrical-lock-core-vs-standard-cylinder/",
       "role": "article",
       "gsc_7d": {
-        "clicks": 0,
-        "impressions": 34,
-        "ctr": 0,
-        "avg_position": 8.088235294117647
+        "clicks": 1,
+        "impressions": 30,
+        "ctr": 0.03333333333333333,
+        "avg_position": 8.133333333333333
       },
       "gsc_28d": {
-        "clicks": 0,
-        "impressions": 67,
-        "ctr": 0,
-        "avg_position": 7.313432835820896
+        "clicks": 1,
+        "impressions": 70,
+        "ctr": 0.014285714285714285,
+        "avg_position": 6.9714285714285715
       },
       "issues": []
     },
@@ -139,15 +139,15 @@
       "role": "article",
       "gsc_7d": {
         "clicks": 0,
-        "impressions": 23,
+        "impressions": 25,
         "ctr": 0,
-        "avg_position": 12.565217391304348
+        "avg_position": 11.4
       },
       "gsc_28d": {
         "clicks": 0,
-        "impressions": 108,
+        "impressions": 114,
         "ctr": 0,
-        "avg_position": 7.62962962962963
+        "avg_position": 7.56140350877193
       },
       "issues": []
     },
@@ -156,15 +156,15 @@
       "role": "commercial",
       "gsc_7d": {
         "clicks": 1,
-        "impressions": 16,
-        "ctr": 0.0625,
-        "avg_position": 22.4375
+        "impressions": 14,
+        "ctr": 0.07142857142857142,
+        "avg_position": 16.92857142857143
       },
       "gsc_28d": {
         "clicks": 2,
-        "impressions": 45,
-        "ctr": 0.044444444444444446,
-        "avg_position": 39.666666666666664
+        "impressions": 44,
+        "ctr": 0.045454545454545456,
+        "avg_position": 40.52272727272727
       },
       "issues": []
     },
@@ -223,10 +223,10 @@
       "observe_14d_at": "2026-10-07T08:00:00+08:00",
       "latest": {
         "window": "7d",
-        "clicks": 0,
-        "impressions": 34,
-        "ctr": 0,
-        "avg_position": 8.088235294117647
+        "clicks": 1,
+        "impressions": 30,
+        "ctr": 0.03333333333333333,
+        "avg_position": 8.133333333333333
       },
       "decision": null
     },
@@ -250,9 +250,9 @@
       "latest": {
         "window": "7d",
         "clicks": 0,
-        "impressions": 23,
+        "impressions": 25,
         "ctr": 0,
-        "avg_position": 12.565217391304348
+        "avg_position": 11.4
       },
       "decision": null
     }
@@ -274,26 +274,26 @@
   "sources": [
     {
       "name": "GA4",
-      "captured_at": "2026-12-19T06:54:14.676Z",
-      "through": "2026-12-18",
+      "captured_at": "2026-12-20T07:02:42.862Z",
+      "through": "2026-12-19",
       "status": "ok"
     },
     {
       "name": "GSC",
-      "captured_at": "2026-12-19T06:54:14.676Z",
-      "through": "2026-12-16",
+      "captured_at": "2026-12-20T07:02:42.862Z",
+      "through": "2026-12-17",
       "status": "ok"
     },
     {
       "name": "SEMrush",
-      "captured_at": "2026-12-19T06:54:14.676Z",
+      "captured_at": "2026-12-20T07:02:42.862Z",
       "through": "2026-09-07",
       "status": "stale"
     },
     {
       "name": "production_audit",
-      "captured_at": "2026-12-19T06:54:14.676Z",
-      "through": "2026-12-19",
+      "captured_at": "2026-12-20T07:02:42.862Z",
+      "through": "2026-12-20",
       "status": "ok"
     }
   ]
